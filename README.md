@@ -41,8 +41,8 @@
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,typescript,javascript,mongodb,firebase,tailwind,go,java,html,css,git,figma" />
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=codewpearl&show_icons=true&locale=en&layout=compact" alt="codewpearl" /></p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Ujjwal-ray&show_icons=true&locale=en&layout=compact" alt="Ujjwal-ray" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=codewpearl&show_icons=true&locale=en" alt="codewpearl" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Ujjwal-ray&show_icons=true&locale=en" alt="Ujjwal-ray" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=codewpearl&" alt="codewpearl" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Ujjwal-ray&" alt="Ujjwal-ray" /></p>
