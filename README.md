@@ -14,7 +14,7 @@
 
 - 🤝 I’m eager to contribute to **open-source projects , collaborations, and learn from fellow developers.**
 
-- 📫 How to reach me **hirepearlqueenray@gmail.com**
+- 📫 How to reach me **uray42428@gmail.com**
 
 - ⚡ Fun fact **I love to play basketball and explore new technologies in web development world.**
 
