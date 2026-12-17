@@ -2,7 +2,7 @@
 <h1 align="center">U Can Call Me ujjwal !!</h1>
 <h3 align="center">From Code to Creation – A Journey into Web And App Development</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=codewpearl&label=Profile%20views&color=0e75b6&style=flat" alt="codewpearl" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Ujjwal-ray&label=Profile%20views&color=0e75b6&style=flat" alt="Ujjwal-ray" /> </p>
 
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif">
