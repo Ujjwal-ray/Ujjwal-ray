@@ -24,10 +24,10 @@
   <a href="https://x.com/UjjwalRay08">
     <img src="https://skillicons.dev/icons?i=twitter" height="40"/>
   </a>
-  <a href="https://linkedin.com/in/pearl queen ray">
+  <a href="https://linkedin.com/in/ujjwal ray">
     <img src="https://www.linkedin.com/in/ujjwal-ray-106228455" height="40"/>
   </a>
-  <a href="https://instagram.com/_pearl_1005">
+  <a href="https://instagram.com/ujjwalray_08">
     <img src="https://www.instagram.com/ujjwalray_08?fqnt=MTBseWRuYnliNHh4OA==" height="40"/>
   </a>
   <a href="https://leetcode.com/pearl queen ray">
