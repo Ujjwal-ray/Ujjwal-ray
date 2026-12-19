@@ -32,9 +32,7 @@
   <a href="https://instagram.com/ujjwalray_08" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" height="40"/>
   </a>
-  <a href="https://leetcode.com/pearl queen ray">
-    <img src="https://skillicons.dev/icons?i=leetcode" height="40"/>
-  </a>
+ 
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
