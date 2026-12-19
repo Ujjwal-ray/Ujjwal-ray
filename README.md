@@ -21,14 +21,14 @@
 <h3 align="left">Connect with me:</h3>
 
 <p align="left">
-  <a href="https://twitter.com/pearl ray">
+  <a href="https://x.com/UjjwalRay08">
     <img src="https://skillicons.dev/icons?i=twitter" height="40"/>
   </a>
   <a href="https://linkedin.com/in/pearl queen ray">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+    <img src="https://www.linkedin.com/in/ujjwal-ray-106228455" height="40"/>
   </a>
   <a href="https://instagram.com/_pearl_1005">
-    <img src="https://skillicons.dev/icons?i=instagram" height="40"/>
+    <img src="https://www.instagram.com/ujjwalray_08?fqnt=MTBseWRuYnliNHh4OA==" height="40"/>
   </a>
   <a href="https://leetcode.com/pearl queen ray">
     <img src="https://skillicons.dev/icons?i=leetcode" height="40"/>
