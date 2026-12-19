@@ -25,12 +25,12 @@
     <img src="https://skillicons.dev/icons?i=twitter" height="40"/>
   </a>
  
-  <a href="https://linkedin.com/in/ujjwal-ray-106228455" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="35"/>
+   <a href="https://linkedin.com/in/ujjwal-ray-106228455" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
   </a>
 
   <a href="https://instagram.com/ujjwalray_08" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="35"/>
+    <img src="https://skillicons.dev/icons?i=instagram" height="40"/>
   </a>
   <a href="https://leetcode.com/pearl queen ray">
     <img src="https://skillicons.dev/icons?i=leetcode" height="40"/>
