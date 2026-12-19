@@ -10,13 +10,13 @@
   
 - 🔭 I’m interested in **dev and agentic ai**
 
-- 🌱 I’m currently learning **go lang nd gen ai**
+- 🌱 I’m currently learning **full stack and gen ai**
 
 - 🤝 I’m eager to contribute to **open-source projects , collaborations, and learn from fellow developers.**
 
 - 📫 How to reach me **uray42428@gmail.com**
 
-- ⚡ Fun fact **I love to play basketball and explore new technologies in web development world.**
+- ⚡ Fun fact **I love to play chess and explore new technologies in web development world.**
 
 <h3 align="left">Connect with me:</h3>
 
@@ -38,7 +38,7 @@
 <h3 align="left">Languages and Tools:</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,typescript,javascript,mongodb,firebase,tailwind,go,java,html,css,git,figma" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,typescript,javascript,mongodb,firebase,tailwind,java,html,css,git,figma" />
 </p>
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Ujjwal-ray&show_icons=true&locale=en&layout=compact" alt="Ujjwal-ray" /></p>
